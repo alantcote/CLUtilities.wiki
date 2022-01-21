@@ -1,1 +1,2 @@
-1. Demo for the swing tree with file icons.
+* Demo for the swing tree with file icons.
+* Full array of unit test cases.
