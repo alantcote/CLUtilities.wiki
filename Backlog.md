@@ -1,2 +1,3 @@
-* Demo for the swing tree with file icons.
 * Full array of unit test cases.
+* A variant of `cotelab.util.javafx.scene.control.FileIconFactory` that uses [JCache](https://github.com/jsr107/jsr107spec), at least as the caching mechanism for [Icon](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/javax/swing/Icon.html) to [ImageView](https://openjfx.io/javadoc/17/javafx.graphics/javafx/scene/image/ImageView.html). Might additionally provide [File](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/File.html) to [Icon](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/javax/swing/Icon.html) caching.
+* A variant of `cotelab.util.javafx.scene.control.FileTreeView` that uses [Path](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/nio/file/Path.html) instead of [File](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/File.html) as its backing data type.
