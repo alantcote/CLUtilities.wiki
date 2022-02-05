@@ -17,7 +17,7 @@
 * Update the pom.xml.
     * The pom.xml should declare the correct verion.
     * The minimum set of dependencies is declared, with appropriate scoping.
-    * The newest none-snapshot version of each dependency is used, with any exceptions to this rule documented with suitable reasons.
-* Delivery-intent code is well formatted and causes no compiler errors or warnings.
+    * The newest non-snapshot version of each dependency is used, with any exceptions to this rule documented with suitable reasons.
+* Delivery-intent code is well formatted and causes no compiler errors or unjustified warnings.
 * If there was a previous release, then the release notes should include prose summarizing the changes between the releases.
     * If more detail should be provided, the release notes should direct the reader to documents and/or web pages that provide it.
