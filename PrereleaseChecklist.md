@@ -1,6 +1,9 @@
 # Prerelease Checklist (work in progress)
 
 * Plan and perform the checklist (and release, itself) deliberately, assuming nothing.
+* No build errors.
+* No unjustified build warnings.
+* Tidy and readable pom.xml.
 * Audit the Javadoc comments.
     * No errors or warnings when generating API documentation.
     * The generated documentation is accurate, clear, and usable.
