@@ -13,7 +13,6 @@
     * There may be test methods that are left to pass without actually testing anything, if no practical or useful way of testing can be found.
 * The package structure is rational.
 * The module-info.java is correct and declares only a minimum set of dependencies.
-* Make sure all the community health documents will be included in the release. A statement of the license is key.
 * Update the pom.xml.
     * The pom.xml should declare the correct verion.
     * The minimum set of dependencies is declared, with appropriate scoping.
